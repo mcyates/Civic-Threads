@@ -8,7 +8,7 @@ shopContext.setAttribute("handle", window.location.search.substring(1))
 shopContext.innerHTML = `
 <template>
                 <section class="itemListing">
-                    <shopify-media width="200" height="300" query="product.featuredImage"></shopify-media>
+                    <shopify-media width="335" height=500" query="product.featuredImage"></shopify-media>
                     <div class="productDetails">
                     <h2>
                         <shopify-data query="product.title"></shopify-data>
