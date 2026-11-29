@@ -1558,7 +1558,7 @@ select {
     .productListing section:first-child,
     .productListing section:last-child {
         padding: 2rem;
-        width: 100%;
+        max-width: max-content;
         margin: 0 auto;
     }
 
