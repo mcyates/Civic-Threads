@@ -1557,10 +1557,14 @@ select {
         font-size: 0.85rem;
     }
 
+    .productListing {
+        max-width: max-content;
+    }
+
     .productListing section:first-child,
     .productListing section:last-child {
         padding: 2rem;
-        max-width: max-content;
+
         margin: 0 auto;
     }
 
