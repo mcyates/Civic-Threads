@@ -1718,7 +1718,7 @@ select {
     --backgroundTwo:#2b2b2b;
     --another-canv-color:#2b2b2b;
     }
-}
+}s
 
 html{
     color-scheme: dark light;
@@ -1766,8 +1766,8 @@ html{
 #light{
     background-color: rgba(251,249,245,.5);
 }
-#dark{
-    --radio-color:rgba(5,5,5,.7);
+#darkI{
+    background-color:rgba(5,5,5,.7);
 }
 #lowContrast{
  --radio-color: rgba(5,5,5,.5);
