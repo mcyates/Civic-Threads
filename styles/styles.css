@@ -12,16 +12,25 @@
     --terracotta: #B9583C;
     --charcoal: #2B2B2B;
     --light-charcoal: #555555;
-    --background: #ffffff;
+    --background: #FBF9F5;
+    --backgroundTwo: #ffffff;
+    --another-canv-color: #f3e6d3;
     --content-width: 1220px;
+    --txt-size: 1rem;
 }
+
+
+
+
+
+
 
 
 body {
     margin: 0;
     font-family: "Inter", Helvetica, Arial, sans-serif;
     color: var(--charcoal);
-    background: #FBF9F5;
+    background: var(--background);
     line-height: 1.5;
 }
 
@@ -350,7 +359,7 @@ shopify-cart::part(tertiary-button) {
 
 .popover-greenbox {
     background-color: #5b8c88;
-    color: #f5ead7;
+    color: var(--canvas);
     padding: 0.5rem;
     margin-block: 1rem;
 }
@@ -438,7 +447,7 @@ article.product > a {
     margin-top: 0.75rem;
     padding: 0.8rem 1rem;
     background: var(--forest);
-    color: #fff;
+    color: var(--backgroundTwo);
     text-decoration: none;
     font-size: 0.9rem;
     text-align: center;
@@ -478,7 +487,7 @@ article.product > a {
 }
 
 .labelCard {
-    background: #f3e6d3;
+    background: var(--another-canv-color);
     padding: 1.25rem;
     min-height: 9rem;
 }
@@ -719,7 +728,7 @@ article.product > a {
     padding-top: 0.8rem;
     border: 1px solid var(--charcoal);
     background: var(--terracotta);
-    color: white;
+    color: var(--backgroundTwo);
 }
 
 .aboutCreating .aboutCard p:last-of-type {
@@ -741,7 +750,7 @@ article.product > a {
 }
 
 .aboutPriceCard {
-    background: #FBF9F5;
+    background: var(--background);
     color: var(--charcoal);
 }
 
@@ -827,7 +836,7 @@ main.productListing section.labelSection {
     text-align: center;
     text-decoration: none;
     font-size: 1rem;
-    color: white;
+    color: var(--backgroundTwo);
 }
 
 @media (max-width: 800px) {
@@ -1345,7 +1354,7 @@ select {
     width: 100%;
     padding: 0.8rem 1rem;
     border: 0;
-    color: white;
+    color: var(--backgroundTwo);
     font: inherit;
     font-size: 0.95rem;
     text-align: left;
@@ -1470,7 +1479,7 @@ select {
 
 .product-detail-page .productMeasurements tr {
     border: 0;
-    background: white;
+    background: var(--background);
     text-align: left;
 }
 
@@ -1640,7 +1649,7 @@ select {
         margin-top: 0.5rem;
         padding: 0.5rem 0.75rem;
         background: var(--forest);
-        color: white;
+        color: var(--backgroundTwo);
         text-align: center;
         text-decoration: none;
         font-size: 0.85rem;
@@ -1653,4 +1662,206 @@ select {
     .productListing .labelSection h2 {
         font-size: 1.75rem;
     }
+   
 }
+
+
+/* Theme and media preferences ~ Lilly */
+
+@media(prefers-color-scheme: light){
+    :root{
+         --forest: #2E4D2D;
+        --coastal: #426F6B;
+        --canvas: #F5EAD7;
+        --terracotta: #B9583C;
+        --charcoal: #2B2B2B;
+        --light-charcoal: #555555;
+        --background: #FBF9F5;
+        --backgroundTwo: #ffffff;
+        --another-canv-color: #f3e6d3;
+    }
+    
+}
+@media(prefers-color-scheme: dark){
+    :root{
+        --charcoal:#a9a9a9;
+        --background:#101010;
+        --another-canv-color:#2b2b2b;
+        --canvas: black;
+        --light-charcoal: #555555;
+        --backgroundTwo: #2b2b2b;
+    }
+    
+}
+@media(prefers-contrast: more ){
+    :root{
+    --background:black;
+    --canvas:black;
+    --charcoal:red;
+    --light-charcoal:yellow;
+    --terracotta:red;
+    --radio-color:rgba(20,245,226,1);
+    --forest:rgba(20,245,226,1);
+    --backgroundTwo:black;
+    --coastal:yellow;
+    --another-canv-color:black;
+    }
+}
+@media(prefers-contrast: less ){
+    :root{
+    --background:#2B2B2B;
+    --charcoal:#929191; 
+    --light-charcoal:black;
+    --canvas:#101010;
+    --forest: #405846;
+    --terracotta: #663f35;
+    --backgroundTwo:#2b2b2b;
+    --another-canv-color:#2b2b2b;
+    }
+}
+
+html{
+    color-scheme: dark light;
+}
+
+/* styles children direct children to look like sides of shirt */
+
+ #themes fieldset > div{
+    display:grid;
+    gap:10px;
+    width:100%;
+    border-radius: 9px;
+    border:1px var(--charcoal) solid;
+    background-color: #F5EAD7;
+    justify-items: left;
+     padding:5px;
+}
+/* makes all children inside inner divs absolute: this served the purpose of overlaying radio buttons onto images of buttons */
+ #themes div div  *{
+    position: absolute;
+} *
+
+#themer label{
+    position:relative;
+    display:inline;
+    font-weight: bold;
+    left:70px;
+    top:9px;}
+
+/* makes radios the size of button image */
+
+#themer input[type="radio"]{
+    appearance: none;
+    width:54px;
+    height: 54px;
+    outline: 1.5px solid black;
+    border-radius: 50%;
+}
+
+#themes img{background: var(--radio-color);
+    border-radius: 50%;
+    top:1.5px;
+    left:1.5px;
+}
+#light{
+    background-color: rgba(251,249,245,.5);
+}
+#dark{
+    --radio-color:rgba(5,5,5,.7);
+}
+#lowContrast{
+ --radio-color: rgba(5,5,5,.5);
+}
+#highContrast{
+    --radio-color:rgba(20,245,226,1);
+} 
+
+
+
+input[type="radio"]:hover{
+    box-shadow: 3px 3px 3px black;
+    cursor:pointer;
+}
+#themes div div{
+    display:grid;
+    width:54px;
+    height:54px;
+    position:relative;
+    justify-items: center;
+    align-items: center;
+}
+#themes fieldset{
+    border:0;
+}
+.disappear{
+    opacity: 0;
+    height:0;
+    overflow: hidden;
+}
+
+#themesButton{
+    text-align:center;
+    font-weight: bold;
+    aspect-ratio: 1/1;
+}
+:root:has(#glasses:checked){
+   font-size: clamp(1.2rem, 1.5em, 4rem);
+    --forest: #2E4D2D;
+    --coastal: #426F6B;
+    --canvas: #F5EAD7;
+    --terracotta: #B9583C;
+    --charcoal: #2B2B2B;
+    --light-charcoal: #555555;
+    --background: #FBF9F5;
+    --backgroundTwo: #ffffff;
+    --another-canv-color: #f3e6d3;
+} 
+
+:root:has(#lowContrast:checked){
+    --background:#2B2B2B;
+     --charcoal:#929191; 
+     --light-charcoal:black;
+    --canvas:#101010;
+    --forest: #405846;
+    --terracotta: #663f35;
+    --backgroundTwo:#2b2b2b;
+    --another-canv-color:#2b2b2b;
+}
+:root:has(#contrast:checked){
+    --background:black;
+    --canvas:black;
+    --charcoal:red;
+    --light-charcoal:yellow;
+    --terracotta:red;
+    --radio-color:rgba(20,245,226,1);
+    --forest:rgba(20,245,226,1);
+    --backgroundTwo:black;
+    --coastal:yellow;
+    --another-canv-color:black;
+    
+
+}
+:root:has(#light:checked){
+    --forest: #2E4D2D;
+    --coastal: #426F6B;
+    --canvas: #F5EAD7;
+    --terracotta: #B9583C;
+    --charcoal: #2B2B2B;
+    --light-charcoal: #555555;
+    --background: #FBF9F5;
+    --backgroundTwo: #ffffff;
+    --another-canv-color: #f3e6d3;
+
+}
+:root:has(#dark:checked){
+    --charcoal:#a9a9a9;
+    --background:#101010;
+    --another-canv-color:#2b2b2b;
+    --canvas: black;
+    --light-charcoal: #555555;
+    --backgroundTwo: #2b2b2b;
+}
+
+
+
+

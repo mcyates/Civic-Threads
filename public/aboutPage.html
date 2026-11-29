@@ -22,6 +22,41 @@
 </head>
 
 <body class="about-page">
+        <aside id="themer">
+             <button id="themesButton" aria-label="themes button, see options by clicking">Theme</button>
+            <form action="" id="themes">
+                <fieldset id="collapsed" >
+                    <div id="cascade" class="disappear">
+                        <div class="cascade">
+                            <img src="../assets/themeui/blackerButtonsmalCopy.png" alt="" >
+                            <input type="radio" name="theme" id="light">
+                            <label for="light">Light</label>
+                        </div>
+                            
+                        <div class="cascade">
+                                <img id="dark" src="../assets/themeui/blackerButtonsmalCopy.png"  alt="" >
+                                <input type="radio" name="theme" id="dark">
+                                <label for="dark">Dark</label>
+                        </div>
+                        <div class="cascade">
+                                <img id="lowContrast" src="../assets/themeui/blackerButtonsmalCopy.png"  alt="" >
+                                <input type="radio" name="theme" id="lowContrast">
+                                <label for="lowContrast">low Contrast</label>
+                        </div>
+                        <div class="cascade">
+                                <img id="highContrast"src="../assets/themeui/contrastButton.png" alt="" >
+                                <input type="radio" name="theme" id="contrast">
+                                <label for="contrast">High Contrast</label>
+                        </div>
+                        <div class="cascade">
+                                <img src="../assets/themeui/blackerButtonsmalCopy.png" alt="" >
+                                <input type="radio" name="theme" id="glasses">
+                                <label for="glasses">Larger Font</label>
+                        </div>
+                    </div>
+                </fieldset>
+            </form>
+    </aside>
     <!-- Header Section -->
     <header>
         <a href="../index.html">Civic / Threads</a>
@@ -153,6 +188,7 @@
             public-access-token="a666c1f30c44e51fbf7304aef2b9de15">
             <shopify-cart id="cart"></shopify-cart>
         </shopify-store>
+        
     </main>
 
     <!-- Footer -->

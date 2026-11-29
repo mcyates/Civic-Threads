@@ -31,3 +31,41 @@ if (sort != null) {
         resetProdLinks(200);
     });
 }
+
+
+
+
+// ~Lilly
+let themesButton = document.querySelector("#themesButton");
+let buttonOptions = document.querySelector("fieldset > div"); 
+const chosenThemes = document.querySelectorAll('[name="theme"]');
+
+
+themesButton.addEventListener("click", function() {
+
+    buttonOptions.classList.toggle("disappear");
+});
+
+
+const rememberTheme = function(theme){
+        localStorage.setItem("theme",theme);
+}
+
+const getTheme = function() {
+    const activeTheme = localStorage.getItem("theme");
+    chosenThemes.forEach((themeOption) => {
+        if (themeOption.id === activeTheme){
+            themeOption.checked = true;
+        }
+    });
+};
+
+
+chosenThemes.forEach(option => {
+    option.addEventListener("click",() =>{
+        rememberTheme(option.id);
+    });
+});
+
+
+document.onload = getTheme();
