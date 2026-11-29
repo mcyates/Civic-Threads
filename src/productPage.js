@@ -4,11 +4,11 @@ let shopifyStore = document.querySelector("shopify-store");
 let shopContext = document.createElement("shopify-context");
 shopContext.setAttribute("type", "product")
 shopContext.setAttribute("handle", window.location.search.substring(1))
-
+// populates product page with product info based on product handle in the href.
 shopContext.innerHTML = `
 <template>
                 <section class="itemListing">
-                    <shopify-media width="200" height="300" query="product.featuredImage"></shopify-media>
+                    <shopify-media width="335" height=500" query="product.featuredImage"></shopify-media>
                     <div class="productDetails">
                     <h2>
                         <shopify-data query="product.title"></shopify-data>

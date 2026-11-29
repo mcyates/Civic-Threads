@@ -168,7 +168,8 @@ header nav button img {
 
 .intro p {
     margin: 0 auto;
-    max-width: 640px;
+    max-width: 750px;
+    text-align: left;
 }
 
 
@@ -450,9 +451,11 @@ article.product > a {
     max-width: 562px;
 }
 
-/* .product > a {
-    max-width: 562px;
-} */
+.itemListing {
+    & shopify-media-image-1 {
+        width: 100rem;
+    }
+}
 
 /* Trust */
 .trust {
@@ -1115,8 +1118,13 @@ header nav ul {
 
 }
 
-.individualProductDetailPage section:nth-child(2) div {
-    width: 100%;
+    /* SECTION DISPLAY*/
+    .productListing section:first-child,
+    .productListing section:last-child {
+        padding: 2rem;
+        width: 100vw;
+        margin: 0 auto;
+    }
 
 }
 
