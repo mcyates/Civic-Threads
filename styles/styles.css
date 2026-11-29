@@ -1118,13 +1118,13 @@ header nav ul {
 
 }
 
-    /* SECTION DISPLAY*/
-    .productListing section:first-child,
-    .productListing section:last-child {
-        padding: 2rem;
-        width: 100vw;
-        margin: 0 auto;
-    }
+/* SECTION DISPLAY*/
+.productListing section:first-child,
+.productListing section:last-child {
+    padding: 2rem;
+    width: 100vw;
+    margin: 0 auto;
+}
 
 }
 
@@ -1559,7 +1559,9 @@ select {
 
     .productListing section:first-child,
     .productListing section:last-child {
+        padding: 2rem;
         width: 100%;
+        margin: 0 auto;
     }
 
     .productListing section:nth-child(1) {
