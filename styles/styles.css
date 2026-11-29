@@ -7,9 +7,9 @@
 
 :root {
     --forest: #2E4D2D;
-    --coastal: #5B8C88;
+    --coastal: #426F6B;
     --canvas: #F5EAD7;
-    --terracotta: #C46A4B;
+    --terracotta: #B9583C;
     --charcoal: #2B2B2B;
     --light-charcoal: #555555;
     --background: #ffffff;
@@ -569,6 +569,7 @@ article.product > a {
 .homeLogo {
     width: 100%;
     height: auto;
+    aspect-ratio: 1463 / 590;
 }
 
 :is(.home-page, .about-page, .product-detail-page) :is(button,
@@ -1251,6 +1252,7 @@ select {
     grid-template-columns: 1fr 1fr;
     gap: 3.5rem;
     width: 80%;
+    min-height: 190rem;
     justify-self: center;
     justify-items: center;
 }
