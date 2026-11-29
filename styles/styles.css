@@ -1238,7 +1238,7 @@ select {
 
 .productListing {
     margin: 0 auto;
-    width: 100%;
+    max-width: max-content;
     font-size: 20px;
 }
 
@@ -1555,9 +1555,6 @@ select {
         font-size: 0.85rem;
     }
 
-    .productListing {
-        max-width: max-content;
-    }
 
     .productListing section:first-child,
     .productListing section:last-child {
