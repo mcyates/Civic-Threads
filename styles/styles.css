@@ -782,7 +782,7 @@ article.product > a {
 .aboutPriceCard .aboutOutlineLink {
     margin-top: auto;
     background: var(--light-charcoal);
-    color: white;
+    color: var(--backgroundTwo);
 }
 
 .aboutSources {
@@ -1763,11 +1763,12 @@ html{
     top:1.5px;
     left:1.5px;
 }
-#light{
-    background-color: rgba(251,249,245,.5);
+#lightI{
+    --radio-color: rgba(255,255,255,1);
+    /* rgba(251,249,245,1); */
 }
 #darkI{
-    background-color:rgba(5,5,5,.7);
+    --radio-color:rgba(5,5,5,.7);
 }
 #lowContrast{
  --radio-color: rgba(5,5,5,.5);
@@ -1804,8 +1805,9 @@ input[type="radio"]:hover{
     font-weight: bold;
     aspect-ratio: 1/1;
 }
+
 :root:has(#glasses:checked){
-   font-size: clamp(1.2rem, 1.5em, 4rem);
+   
     --forest: #2E4D2D;
     --coastal: #426F6B;
     --canvas: #F5EAD7;
